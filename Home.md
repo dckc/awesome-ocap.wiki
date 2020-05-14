@@ -23,5 +23,6 @@ If your language has memory safety and encapsulation, and you can keep the globa
  - [[Monte]] is another ocap language in the tradition of E and python.
  - that scala thing...
  - [[JoeE]] shows how to do it in Java, though it has gone fallow
+ - Emily for ocaml...
 
 [[CapnProto]] can be used for cross-language interop within or between processes. Likewise, [[CapTP]] goes between vats.

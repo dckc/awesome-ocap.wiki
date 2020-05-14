@@ -6,4 +6,5 @@ Let's build a [Pattern Language](https://wiki.c2.com/?PatternLanguage) for [ocap
   - [[SealerUnsealer]]
   - [[PetNames]]
   - [[NotaryInspector]]
+  - [[CoatCheck]]
 

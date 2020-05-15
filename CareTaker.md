@@ -13,7 +13,7 @@ def revocableCapabilityMaker(baseCapableObject)  {
 }
 ```
 
-an **untested!** translation to [[JavaScript]] uses [proxies](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Proxy):
+a translation to [[JavaScript]] uses [proxies](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Proxy):
 
 ```js
 function revocableCapabilityMaker(baseCapableObject)  {
@@ -26,8 +26,10 @@ function revocableCapabilityMaker(baseCapableObject)  {
 }
 ```
 
-Implementation in [[Rholang]] is complicated by lack of a spread operator to handle an arbitrary number of process arguments in a `for` construct.
+As noted in [#14)(https://github.com/dckc/awesome-ocap/issues/14), the js code is untested and somewhat incomplete, and an implementation in [[Rholang]] is complicated by lack of a spread operator to handle an arbitrary number of process arguments in a `for` construct.
 
-refs:
-  - 2018: [A Rholang tutorial · rchain/rchain](https://github.com/rchain/rchain/blob/master/docs/rholang/rholangtut.md)
+## References
+
   - 2017: [Robust and compositional verification of object capability patterns](https://people.mpi-sws.org/~dreyer/papers/ocpl/paper.pdf)
+  - 2003: [Paradigm regained: Abstraction mechanisms for access control](http://www.erights.org/talks/asian03/paradigm-revised.pdf). by Miller and Shapiro.
+  - 1974-11: _Naming and Protection in Extendible Operating Systems_ by Redell

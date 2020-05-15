@@ -26,7 +26,7 @@ function revocableCapabilityMaker(baseCapableObject)  {
 }
 ```
 
-As noted in [#14](https://github.com/dckc/awesome-ocap/issues/14), the js code is untested and somewhat incomplete, and an implementation in [[Rholang]] is complicated by lack of a spread operator to handle an arbitrary number of process arguments in a `for` construct.
+_As noted in [#14](https://github.com/dckc/awesome-ocap/issues/14), the js code is untested and somewhat incomplete, and an implementation in [[Rholang]] is complicated by lack of a spread operator to handle an arbitrary number of process arguments in a `for` construct._
 
 ## References
 

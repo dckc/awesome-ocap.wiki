@@ -17,12 +17,10 @@ The [A Rholang tutorial](https://github.com/rchain/rchain/blob/master/docs/rhola
 If your language has memory safety and encapsulation, and you can keep the global namespace to immutable data, you should be able to use object capability discipline.
 
  - [[DisciplinedPython]] is a convention for using ocap discipline in python.
- - [[PonyLanguage]] ...
- - recent guile work?
-   - Reese showed how to do it in scheme long ago
  - [[Monte]] is another ocap language in the tradition of E and python.
- - that scala thing...
- - [[JoeE]] shows how to do it in Java, though it has gone fallow
- - Emily for ocaml...
+ - [Joe-E](https://people.eecs.berkeley.edu/~daw/papers/joe-e-ndss10.pdf) showed how to do it in Java in 2008
+ - [Emily](https://www.hpl.hp.com/techreports/2006/HPL-2006-116.html) was a 2006 project for ocaml. See also [Ocaml and Emily in a Walnut](http://www.skyhunter.com/marcs/emilyWalnut.html).
+
+See the [Programming Languages](https://github.com/dckc/awesome-ocap#programming-languages) section for pony, scala, scheme (racket), and more.
 
 [CapnProto](https://capnproto.org/) can be used for cross-language interop within or between processes. Likewise, [CapTP](https://www.npmjs.com/package/@agoric/captp) goes between vats.

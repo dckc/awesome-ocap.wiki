@@ -12,7 +12,7 @@ Let's build a [Pattern Language](https://wiki.c2.com/?PatternLanguage) for objec
 
 The [A Rholang tutorial](https://github.com/rchain/rchain/blob/master/docs/rholang/rholangtut.md) by Mike Stay and the rchain core team in 2018 shows how to use several of them in [[Rholang]].
 
-## What about [my langauge]?
+## What about [my language]?
 
 If your language has memory safety and encapsulation, and you can keep the global namespace to immutable data, you should be able to use object capability discipline.
 
@@ -23,4 +23,4 @@ If your language has memory safety and encapsulation, and you can keep the globa
 
 See the [Programming Languages](https://github.com/dckc/awesome-ocap#programming-languages) section for pony, scala, scheme (racket), and more.
 
-[CapnProto](https://capnproto.org/) can be used for cross-language interop within or between processes. Likewise, [CapTP](https://www.npmjs.com/package/@agoric/captp) goes between vats.
+[CapnProto](https://capnproto.org/) can be used for cross-language interop within or between processes. Likewise, [the CapTP NPM package](https://www.npmjs.com/package/@agoric/captp) provides promise-based RPC via any connection that can send and receive JSON strings.

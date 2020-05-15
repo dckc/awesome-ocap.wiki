@@ -12,6 +12,8 @@ From outside an object, there is no way to access the internal state of the obje
 
 _excerpted from [Intro to Monte](https://monte.readthedocs.io/en/latest/intro.html#object-capability-discipline)_
 
+[[Rholang]] enforces OCap Discipline, as does the SES [[JavaScript]] dialect.
+
 ## References
  - 2006-05: Miller, M.S.: [Robust Composition: Towards a Unified Approach to Access Control and Concurrency Control](http://erights.org/talks/thesis/index.html). PhD thesis, Johns Hopkins University, Baltimore, Maryland, USA
    - See also [a history of E’s ideas](http://www.erights.org/history/index.html).

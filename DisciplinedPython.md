@@ -17,6 +17,9 @@ The python language doesn't enforce encapsulation. Moreover, the [We are all con
 for example: [Practical production python scripts](https://www.madmode.com/2019/python-eng.html)
 
 ```python
+def main(argv, stdout):
+    ...
+
 ...
 
 if __name__ == '__main__':

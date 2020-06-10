@@ -14,10 +14,23 @@ The python language doesn't enforce encapsulation. Moreover, the [We are all con
              - bonus: wrap urllib objects in pathlib API
         - other sources of non-determinism: random numbers, global mutable state
 
-for example: [kumc-bmi/naaccr-tumor-data](https://github.com/kumc-bmi/naaccr-tumor-data/blob/master/CONTRIBUTING.md#ocap-discipline-in-python)
+for example: [Practical production python scripts](https://www.madmode.com/2019/python-eng.html)
+
+```python
+...
+
+if __name__ == '__main__':
+    def _script_io():
+        from sys import argv, stdout
+
+        main(argv, stdout)
+
+    _script_io()
+```
 
 ## References
   - 2019-07-22 [Practical production python scripts](https://www.madmode.com/2019/python-eng.html) in MadMode by dckc
+  - 2020-03-11: [kumc-bmi/naaccr-tumor-data](https://github.com/kumc-bmi/naaccr-tumor-data/blob/master/CONTRIBUTING.md#ocap-discipline-in-python)
   - 2009-03-06: [Neopythonic: Capabilities for Python?](https://neopythonic.blogspot.com/2009/03/capabilities-for-python.html) by Guido van Rossum
     - in response to [Tav's Blog » A Challenge To Break Python Security](http://tav.espians.com/a-challenge-to-break-python-security.html)
   - 2008-09-18 [CapPython, an object\-capability subset of Python \[LWN\.net\]](https://lwn.net/Articles/299692/)

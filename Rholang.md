@@ -5,7 +5,7 @@ The [A Rholang tutorial](https://github.com/rchain/rchain/blob/master/docs/rhola
 
 [js2rho](https://github.com/rchain-community/js2rho) aims to translate [[JavaScript]] to Rholang.
 
-See the [RChain Developer](https://developer.rchain.coop/) site for the latest documentation.
+See the [RChain Developer](https://developer.rchain.coop/) site for the latest documentation such as the [Rholang Cheat Sheet](https://developer.rchain.coop/assets/rholang-cheat-sheet.pdf).
 
 
 ## References

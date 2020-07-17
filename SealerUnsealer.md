@@ -36,3 +36,6 @@ from [MultiSigRevVault.rho#L34-L56](https://github.com/rchain/rchain/blob/dev/ca
     } |
 ```
 
+## References
+
+ - [Sealers and Unsealers from E in a Walnut](http://wiki.erights.org/wiki/Walnut/Secure_Distributed_Computing/Capability_Patterns#Sealers_and_Unsealers)

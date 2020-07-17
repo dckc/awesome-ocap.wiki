@@ -1,10 +1,10 @@
-A Sealer and unsealer work a bit like public key cryptography conceptually.
+A sealer and unsealer work a bit like public key cryptography conceptually.
 
-One gives something to the sealer and it puts that into a box that only the corrisponding unsealer can open.
+One gives something to the sealer and it puts that into a box that only the corresponding unsealer can open.
 
-They are an example of an rights amplification pattern.
+They are an example of a rights amplification pattern.
 
-Usefull for passing objects through untrusted callers/objects/parties with out the latter gaining direct access to those passed objects.
+Useful for passing objects through untrusted callers/objects/parties with out the latter gaining direct access to those passed objects.
 
 ## makeSealerUnsealer in Rholang
 

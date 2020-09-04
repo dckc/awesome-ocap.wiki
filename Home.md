@@ -7,7 +7,7 @@ Let's build a [Pattern Language](https://wiki.c2.com/?PatternLanguage) for objec
   - [[SealerUnsealer]]
   - [[PetNames]]
   - [[NotaryInspector]]
-  - [[CoatCheck]]
+  - [[ClaimCheck]]
 
 [E in a Walnut](http://wiki.erights.org/wiki/Category:Walnut) by Marc Stiegler in 2000 is one of the earliest and best works containing a selection of [ocap patterns](http://wiki.erights.org/wiki/Walnut/Secure_Distributed_Computing/Capability_Patterns).
 

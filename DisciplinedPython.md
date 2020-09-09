@@ -6,7 +6,7 @@ The python language doesn't enforce encapsulation. Moreover, the [We are all con
         - vs. python community norm: "we're all adults here"
   - **Primitive effects only via references**
       - Python doesn't enforce this; it's a coding convention
-      - Only access powerful functions inside `if __name__ == '__main__':`
+      - Only import powerful functions inside a scope set off by `if __name__ == '__main__':`
          - I/O:
            - pass around `pathlib.Path` objects instead of using `open(str)`,
              which is like casting an int to a pointer

@@ -28,6 +28,26 @@ function revocableCapabilityMaker(baseCapableObject)  {
 
 _As noted in [#14](https://github.com/dckc/awesome-ocap/issues/14), the js code is untested and somewhat incomplete, and an implementation in [[Rholang]] is complicated by lack of a spread operator to handle an arbitrary number of process arguments in a `for` construct._
 
+```scala
+new MakeRevokableForwarder in {
+ 2   contract MakeRevokableForwarder(target, ret) = {
+ 3     new port, kill, forwardFlag in {
+ 4       ret!(*port, *kill) |
+ 5       forwardFlag!(true) |
+ 6       contract port(msg) = {
+ 7         for (@status <- forwardFlag) {
+ 8           forwardFlag!(status) |
+ 9           match status { true => target!(*msg) }
+10         }
+11       } |
+12       for (_ <- kill; _ <- forwardFlag) {
+13         forwardFlag!(false)
+14       }
+15     }
+16   }
+17 }
+```
+
 ## References
 
   - 2017: [Robust and compositional verification of object capability patterns](https://people.mpi-sws.org/~dreyer/papers/ocpl/paper.pdf)

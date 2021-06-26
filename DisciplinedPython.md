@@ -4,7 +4,8 @@ The python language doesn't enforce encapsulation. Moreover, the [We are all con
       - Python is memory-safe.
       - Python doesn't enforce encapsulation; it's a coding convention.
         - vs. python community norm: "we're all adults here"
-  - **Primitive effects only via references**
+  - **Primitive effects only via references**  
+    _aka no [ambient authority](https://en.wikipedia.org/wiki/Ambient_authority)_
       - Python doesn't enforce this; it's a coding convention
       - Only import powerful functions inside a scope set off by `if __name__ == '__main__':`
          - I/O:

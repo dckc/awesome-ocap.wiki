@@ -15,7 +15,7 @@ The [A Rholang tutorial](https://github.com/rchain/rchain/blob/master/docs/rhola
 
 ## What about [my language]?
 
-If your language has memory safety and encapsulation, and you can keep the global namespace to immutable data, you should be able to use object capability discipline.
+If your language has memory safety and encapsulation, and you can keep the global namespace to immutable data, you should be able to use [[OCap Discipline]].
 
  - [[DisciplinedPython]] is a convention for using ocap discipline in python.
  - [[Monte]] is another ocap language in the tradition of E and python.

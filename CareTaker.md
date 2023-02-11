@@ -13,7 +13,7 @@ def revocableCapabilityMaker(baseCapableObject)  {
 }
 ```
 
-a translation to [[JavaScript]] uses [proxies](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Proxy):
+[[JavaScript]]  provides [Proxy.revocable](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Proxy/revocable). It's part of the [ECMAScript language specification](https://tc39.es/ecma262/multipage/reflection.html#sec-proxy.revocable) but if you were to implement it it would be something like:
 
 ```js
 function revocableCapabilityMaker(baseCapableObject)  {

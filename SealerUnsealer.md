@@ -39,3 +39,5 @@ from [MultiSigRevVault.rho#L34-L56](https://github.com/rchain/rchain/blob/dev/ca
 ## References
 
  - [Sealers and Unsealers from E in a Walnut](http://wiki.erights.org/wiki/Walnut/Secure_Distributed_Computing/Capability_Patterns#Sealers_and_Unsealers)
+
+todo: integrate caja version: https://github.com/googlearchive/caja/blob/1056be89dad487f9178d89f462fe5cb207c7e604/src/com/google/caja/ses/ejectorsGuardsTrademarks.js#L158-L186

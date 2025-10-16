@@ -14,7 +14,7 @@ The URL *is* the capability.
 ✔️ Scoped and revocable authority  
 ⚠️ Bearer semantics — must protect against link leakage and reuse  
 
-**Related patterns:** [Bearer Token](#), [Pre-Signed URL](#), [CareTaker (Single-Use Token)](#)
+**Related patterns:** [[Bearer Token]], [[Pre-Signed URL]], [[CareTaker]]
 
 **Citations:**  
 - [*Password reset workflow*](https://docs.djangoproject.com/en/stable/topics/auth/default/#using-the-views) — Django Documentation (2013, ongoing).  

@@ -28,7 +28,7 @@ function revocableCapabilityMaker(baseCapableObject)  {
 
 ### 🪄 Magic Links as CareTakers
 
-Email [[Magic Link|Magic Links]] for login, password reset, and account verification are a widespread modern instance of the [[CareTaker]] pattern.
+Email [[Magic Links|Magic Link]] for login, password reset, and account verification are a widespread modern instance of the [[CareTaker]] pattern.
 
 Each link is a **single-use bearer capability**:  
 - created for a specific principal (user account),  

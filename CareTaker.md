@@ -26,6 +26,23 @@ function revocableCapabilityMaker(baseCapableObject)  {
 }
 ```
 
+### 🪄 Magic Links as CareTakers
+
+Email [[Magic Links]] for login, password reset, and account verification are a widespread modern instance of the [[CareTaker]] pattern.
+
+Each link is a **single-use bearer capability**:  
+- created for a specific principal (user account),  
+- valid for a short time window, and  
+- consumed upon use.
+
+Unlike generic bearer tokens, these are typically **purpose-bound** (“reset password,” “confirm email,” “sign in once”) and are **invalidated after redemption**, embodying the same discipline as a CareTaker that passes a message once and then vanishes.
+
+These systems illustrate the same design motivation as CareTaker:  
+**confine authority to one act, one subject, one moment.**
+
+
+----
+
 _As noted in [#14](https://github.com/dckc/awesome-ocap/issues/14), the js code is untested and somewhat incomplete, and an implementation in [[Rholang]] is complicated by lack of a spread operator to handle an arbitrary number of process arguments in a `for` construct._
 
 ```scala

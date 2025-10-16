@@ -1,6 +1,6 @@
 Welcome Visitors!
 
-Let's build a [Pattern Language](https://wiki.c2.com/?PatternLanguage) for object capability ([[ocap|Ocap Discipline]]) patterns, especially their use in secure [[JavaScript]] and [[Rholang]].
+Let's build a [Pattern Language](https://wiki.c2.com/?PatternLanguage) for object capability ([[ocap|Ocap Discipline]]) patterns, especially their use in hardened [[JavaScript]].
 
   - [[Facet]]
   - [[CareTaker]]

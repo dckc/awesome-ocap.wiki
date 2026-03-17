@@ -32,6 +32,10 @@ if __name__ == '__main__':
     _script_io()
 ```
 
+## Style Guide, Tooling (WIP)
+
+ - [OCap style guide, lint tools for .py #69](https://github.com/dckc/awesome-ocap/pull/69)
+
 ## References
   - 2019-07-22 [Practical production python scripts](https://www.madmode.com/2019/python-eng.html) in MadMode by dckc
   - 2020-03-11: [kumc-bmi/naaccr-tumor-data](https://github.com/kumc-bmi/naaccr-tumor-data/blob/master/CONTRIBUTING.md#ocap-discipline-in-python)

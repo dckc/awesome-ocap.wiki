@@ -25,6 +25,7 @@ specific Rover to whom the name refers.
 
 ## References
 
+ - 2025: [Petnames: A humane approach to secure, decentralized naming](https://files.spritely.institute/papers/petnames.html) by Christine Lemmer-Webber, Mark S. Miller, Zachary Larson, Kate Sills, Eli Yaacoby
  - 2005: [Petname Tool: Enabling web site recognition using the existing SSL infrastructure](https://www.w3.org/2005/Security/usability-ws/papers/02-hp-petname/) by Tyler Close
  - 2005: [Petname Systems](https://www.hpl.hp.com/techreports/2005/HPL-2005-148.pdf) by Marc Stiegler 
  - [PetName Markup Language](http://www.erights.org/elib/capability/pnml.html)

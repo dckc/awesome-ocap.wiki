@@ -25,6 +25,8 @@ specific Rover to whom the name refers.
 
 ## References
 
+ - 2026: [Containing AI Agents: The Endo Familiar Demo](https://dcfoundation.io/containing-ai-agents-the-endo-familiar-demo/) DCF
+   - `@endo/daemon` 2.x releases: [2.0.0](https://github.com/endojs/endo/blob/master/packages/daemon/CHANGELOG.md#200-2024-02-23) 2024-02 thru [2.3.0](https://github.com/endojs/endo/blob/master/packages/daemon/CHANGELOG.md#230-2024-05-07) 2024-05 and so on
  - 2025: [Petnames: A humane approach to secure, decentralized naming](https://files.spritely.institute/papers/petnames.html) by Christine Lemmer-Webber, Mark S. Miller, Zachary Larson, Kate Sills, Eli Yaacoby
  - 2005: [Petname Tool: Enabling web site recognition using the existing SSL infrastructure](https://www.w3.org/2005/Security/usability-ws/papers/02-hp-petname/) by Tyler Close
  - 2005: [Petname Systems](https://www.hpl.hp.com/techreports/2005/HPL-2005-148.pdf) by Marc Stiegler 

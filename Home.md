@@ -24,4 +24,10 @@ If your language has memory safety and encapsulation, and you can keep the globa
 
 See the [Programming Languages](https://github.com/dckc/awesome-ocap#programming-languages) section for pony, scala, scheme (racket), and more.
 
-[CapnProto](https://capnproto.org/) can be used for cross-language interop within or between processes. Likewise, [the CapTP NPM package](https://www.npmjs.com/package/@agoric/captp) provides promise-based RPC via any connection that can send and receive JSON strings.
+## Between languages / parties
+
+Approaches include:
+
+ - [CapnProto](https://capnproto.org/) can be used for cross-language interop within or between processes.
+ - [OCapN](https://www.ocapn.org/) is an emerging framework for networked capabilities.
+ - [The CapTP NPM package](https://www.npmjs.com/package/@agoric/captp) provides promise-based RPC via any connection that can send and receive JSON strings. Does not provide 3 party hand-off, but otherwise quite similar to OCapN.
